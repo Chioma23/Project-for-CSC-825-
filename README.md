@@ -1,6 +1,3 @@
-# Project-for-CSC-825-
-The Classroom Seat Allocator is a Python application that automates seat assignment for students during classes or exams. Using core Object-Oriented Programming (OOP) concepts, it is ideal for beginners and academic projects. The system has three main classes: Student (stores name and ID), Seat (represents a seat with number and status), and Hall. ~Classroom Seat Allocator
-
 A simple Object-Oriented Python application that automatically assigns classroom or examination seats to students. 
 Built with clean OOP structure, this project is perfect for beginners, students, and academic assignments.
 
